@@ -2,4 +2,117 @@ Welcome to the Up-Bank wiki!
 
 A continuación se muestran los documentos necesarios para la creación de este proyecto. Los mismos describen sobre el funcionamiento y organización del sistema:
 
+# Involucrados en el Proyecto
+
+- Franz Rivera Téllez
+- María Cristina Velázquez García
+- María Fernanda Zavala López
+
+# Análisis de requerimientos
+
+## **1. Introducción**
+
+Actualmente, Banco UP no cuenta con un sistema de transferencias de dinero entre sus clientes. Por lo tanto, se requiere la creación de un sistema que permita a los clientes realizar transferencias de dinero a otros clientes de su cuenta bancaria. El objetivo de este documento es analizar los requerimientos necesarios para desarrollar el sistema de transferencias.
+
+## **2. Requerimientos Funcionales**
+
+**2.1. Autenticación**
+Se debe contar con una pantalla de autenticación que permita al cliente acceder al sistema de transferencias. Se requerirá lo siguiente:
+
+- Usuario y contraseña válidos para acceder al sistema.
+- Si el usuario no tiene una cuenta, deberá registrarse antes de poder acceder al sistema de transferencias.
+
+**2.2. Transferencias**
+Se deberá contar con una pantalla de transferencias que permita al cliente realizar transferencias de dinero a otros clientes. Se requerirá lo siguiente:
+
+- Cantidad de dinero que se quiere transferir.
+- Número de cuenta del cliente al que se le quiere transferir el dinero.
+- Validación de que el cliente tiene fondos suficientes para realizar la transferencia.
+- Validación de que el número de cuenta del destinatario de la transferencia existe.
+- Posibilidad de cancelar la transferencia antes de completarse.
+
+**2.3. Consulta de Saldo**
+Se deberá contar con una pantalla que muestre al cliente la cantidad de dinero disponible en su cuenta, así como un historial de transferencias realizadas.
+
+## **3. Requerimientos No Funcionales**
+
+3.1. Seguridad
+
+- El sistema deberá contar con medidas de seguridad robustas para evitar cualquier tipo de ataque o robo de información.
+- Las contraseñas de los usuarios deberán ser encriptadas y almacenadas de manera segura.
+- El sistema deberá contar con un sistema de verificación de identidad para asegurar que el usuario está realizando la transferencia.
+
+3.2. Usabilidad
+
+- La interfaz del sistema deberá ser intuitiva y fácil de usar para el cliente.
+- El sistema deberá contar con retroalimentación en tiempo real al usuario para evitar confusiones o errores.
+
+3.3. Performance
+
+- El sistema deberá ser capaz de manejar un alto volumen de transacciones sin retrasos significativos.
+- El tiempo de respuesta del sistema deberá ser rápido para evitar cualquier tipo de interrupción en el proceso de transferencia.
+
+## **4. Restricciones**
+
+- Los clientes y sus cuentas ya están dados de alta en la base de datos, por lo que no se requiere de una pantalla para dar de alta a dichos clientes.
+- Las cuentas de usuario de los clientes para acceder al sistema también ya se tienen registradas en la base de datos.
+
+## **5. Supuestos**
+
+- Se asume que el cliente tiene los fondos suficientes para realizar la transferencia cuando se le permite ingresar la cantidad de dinero a transferir.
+- Se asume que el número de cuenta del destinatario de la transferencia es válido si no se presenta ningún mensaje de error al ingresarlo en el sistema.
+
+## **6. Dependencias**
+
+- El sistema de transferencias dependerá de la base de datos existente de clientes y cuentas bancarias.
+
+## **7. Conclusiones**
+
+Este documento de análisis de requerimientos proporciona una descripción detallada de las funcionalidades y características que se necesitan para desarrollar el sistema de transferencias para Banco UP. Se ha identificado la necesidad de un sistema de autenticación robusto, una pantalla de transferencias con validaciones y posibilidad de cancelación, y una pantalla de consulta de saldo e historial de transacciones. Además, se han identificado requerimientos no funcionales importantes, como la seguridad, la usabilidad y el rendimiento del sistema.
+
+Se han establecido restricciones y supuestos relevantes, y se ha destacado la dependencia del sistema de la base de datos existente de clientes y cuentas bancarias. Este análisis de requerimientos es esencial para garantizar que el sistema de transferencias cumpla con las expectativas del cliente y tenga un alto nivel de calidad, seguridad y rendimiento
+
+
+# Preguntas al cliente
+
+1. ¿Existe alguna restricción en cuanto a la cantidad mínima o máxima que un cliente puede transferir a otro?
+
+*Si, el mínimo es de 100 pesos y el máximo que se puede transferir es de 7 mil por día*
+
+2. ¿Existen diferentes tipos de cuenta bancaria que tengan diferentes límites de transferencia?
+
+*No, es el mismo límite, también tengan en cuenta que un cliente solo puede tener en su cuenta 20 mil, si alguien intenta hacerle una transferencia que sobrepase dicha cantidad, no debe proceder la transacción*
+
+3. ¿Cómo se realizará la validación de la existencia del número de cuenta del cliente al que se quiere transferir?
+
+*Tienen que revisar en la base de datos si existe el número de cuenta registrado asociado a un cliente, si no existe registro en la base de datos del número de cuenta entonces no se debe poder hacer la transferencia*
+
+4. ¿Es necesario que se envíe alguna notificación al cliente que recibe la transferencia?
+
+*No es necesario*
+
+5. ¿Hay algún tipo de comisión o cargo por realizar una transferencia?
+
+*No, es gratuito*
+
+6. ¿Se necesita una funcionalidad para cancelar una transferencia después de realizada?
+
+*No es requerido*
+
+7. ¿Cómo se manejará la transferencia en caso de que el cliente no tenga fondos suficientes para realizarla?
+
+*Si el cliente no tiene fondos suficientes, deben mostrar un mensaje al cliente diciendo que no tiene fondos suficientes para realizar la transferencia*
+
+8. ¿Existe algún requisito en cuanto a la seguridad de las contraseñas de los usuarios?
+
+*El único requisito es que tenga al menos 5 caracteres la contraseña*
+
+9. ¿Se necesita una funcionalidad para realizar transferencias a cuentas de otros bancos o solo entre clientes del Banco UP?
+
+*Solo entre cuentas del Banco UP*
+
+10. ¿Cómo se manejará el registro de las transferencias realizadas por los clientes? ¿Se requerirá algún tipo de reporte o historial de transacciones?
+
+*Se debe mostrar en una página el listado las transacciones que ha recibido así como las que ha enviado el cliente, se debe poder identificar cuando fue transferencia o cuando fue un ingreso.*
+
 
