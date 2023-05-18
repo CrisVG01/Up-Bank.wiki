@@ -115,10 +115,6 @@ Se han establecido restricciones y supuestos relevantes, y se ha destacado la de
 
 *Se debe mostrar en una página el listado las transacciones que ha recibido así como las que ha enviado el cliente, se debe poder identificar cuando fue transferencia o cuando fue un ingreso.*
 
-Diagramas
-![image](https://github.com/CrisVG01/Up-Bank/assets/86333601/b84c1d4b-bc50-467b-ad45-1057bf928e4b)
+# Diagramas
 
-
-![Diagrama2](https://github.com/CrisVG01/Up-Bank/assets/86333601/d84f9047-f58e-4a34-a88e-00351a01b654)
-
-![image](https://github.com/CrisVG01/Up-Bank/assets/86333601/318ef0db-f811-4ba4-9ded-959d72c96ab4)
+![image](https://github.com/CrisVG01/Up-Bank/assets/86333601/883ac88d-b6f3-466d-b9f1-4e0489fa5647)
