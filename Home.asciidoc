@@ -117,5 +117,12 @@ Se han establecido restricciones y supuestos relevantes, y se ha destacado la de
 
 # Diagramas
 
+## Diagrama de Entidad - Relación
+
 ![image](https://github.com/CrisVG01/Up-Bank/assets/86333601/883ac88d-b6f3-466d-b9f1-4e0489fa5647)
-Diagrama de Entidad - Relación
+
+
+## Diagrama de arquitectura de software
+
+![image](https://github.com/CrisVG01/Up-Bank/assets/86333601/c6517cbf-fd6a-4e6d-b0a4-de66971a4cdb)
+
