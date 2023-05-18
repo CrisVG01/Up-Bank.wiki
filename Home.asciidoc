@@ -1,0 +1,5 @@
+Welcome to the Up-Bank wiki!
+
+A continuación se muestran los documentos necesarios para la creación de este proyecto. Los mismos describen sobre el funcionamiento y organización del sistema:
+
+
