@@ -66,7 +66,11 @@ Se deberá contar con una pantalla que muestre al cliente la cantidad de dinero 
 
 - El sistema de transferencias dependerá de la base de datos existente de clientes y cuentas bancarias.
 
-## **7. Conclusiones**
+## **7. Alcances**
+
+El objetivo del proyecto es desarrollar un sistema de transferencias de dinero que cumpla con los requerimientos funcionales y no funcionales establecidos en este documento, proporcionando a los clientes de Banco UP una forma segura y eficiente de realizar transferencias entre cuentas.
+
+## **8. Conclusiones**
 
 Este documento de análisis de requerimientos proporciona una descripción detallada de las funcionalidades y características que se necesitan para desarrollar el sistema de transferencias para Banco UP. Se ha identificado la necesidad de un sistema de autenticación robusto, una pantalla de transferencias con validaciones y posibilidad de cancelación, y una pantalla de consulta de saldo e historial de transacciones. Además, se han identificado requerimientos no funcionales importantes, como la seguridad, la usabilidad y el rendimiento del sistema.
 
